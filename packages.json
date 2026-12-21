@@ -2,5 +2,9 @@
   {
     "package": "sasso",
     "url": "https://github.com/trueopenseat/sasso"
+  },
+  {
+    "package": "rstoolap",
+    "url": "https://github.com/trueopenseat/rstoolap"
   }
 ]
